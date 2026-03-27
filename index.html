@@ -57,10 +57,10 @@
     function draw() {
       ctx.fillStyle = '#16213e';
       ctx.fillRect(0, 0, canvas.width, canvas.height);
-      ctx.fillStyle = '#e94560';
+      ctx.fillStyle = '#ff8c00';
       ctx.fillRect(food.x * CELL, food.y * CELL, CELL - 1, CELL - 1);
       snake.forEach((s, i) => {
-        ctx.fillStyle = i === 0 ? '#0f0' : '#0a0';
+        ctx.fillStyle = i === 0 ? '#1e90ff' : '#1a7ad4';
         ctx.fillRect(s.x * CELL, s.y * CELL, CELL - 1, CELL - 1);
       });
     }
